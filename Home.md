@@ -1,1 +1,7 @@
-Welcome to the ReactJS_Annotations wiki!
+# Welcome to the ReactJS_Annotations wiki! 📜
+
+#### I created this repository, to store some notes and information related to ReactJS, in a public way to contribute to the community as well 🚀
+
+# 📂 Notes currently available:
+
+[🔑 Key In React](https://github.com/joaopelisson/ReactJS_Annotations/wiki/Key-in-React-%F0%9F%9A%80)
