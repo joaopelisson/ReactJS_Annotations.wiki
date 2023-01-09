@@ -4,4 +4,4 @@
 
 # 📂 Notes currently available:
 
-[🔑 Key In React](https://github.com/joaopelisson/ReactJS_Annotations/wiki/Key-in-React-%F0%9F%9A%80)
+[🔑 Key In React](https://github.com/joaopelisson/ReactJS_Annotations/wiki/Key-in-React-%F0%9F%94%91)
