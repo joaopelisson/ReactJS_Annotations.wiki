@@ -4,7 +4,8 @@
 
 
 _Example of dirty code before naming concept is applied_
-_Remember, clean code has nothing to do with code size or variable size!_ 
+
+_**Remember, clean code has nothing to do with code size or variable size!**_ 
 ```js
 const users = ['João', 'Pedro', 'JP']
 
