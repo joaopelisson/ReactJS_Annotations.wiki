@@ -6,6 +6,3 @@
 
 [🔑 Key In React](https://github.com/joaopelisson/ReactJS_Annotations/wiki/Key-in-React-%F0%9F%94%91)
 
-✍ **Clean Code**
-* [Variable naming in javascript ✍](https://github.com/joaopelisson/ReactJS_Annotations/wiki/%5BClean-code%5D-Variable-naming-in-javascript-%E2%9C%8D)
-* [Variable naming in javascript - booleans ✍](https://github.com/joaopelisson/ReactJS_Annotations/wiki/%5BClean-code%5D-Variable-naming-in-javascript---booleans-%E2%9C%8D)
